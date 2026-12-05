@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Hub | Premium Boutique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <a href="#home" class="logo">FASHION<span>HUB.</span></a>
+
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#women">Women</a>
+        <a href="#men">Men</a>
+        <a href="#kids">Kids</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="cart-button" onclick="toggleCart()">
+        🛍 Cart (<span id="cart-count">0</span>)
+    </button>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="subtitle">NEW COLLECTION 2026</p>
+        <h1>Style That<br>Defines You.</h1>
+        <p>
+            Discover beautiful outfits for every moment.
+            Fashion, comfort and elegance in one place.
+        </p>
+        <a href="#collections" class="main-btn">Explore Collection</a>
+    </div>
+</section>
+
+<!-- COLLECTIONS -->
+<section class="collections" id="collections">
+    <p class="subtitle">EXPLORE OUR STORE</p>
+    <h2>Shop By Collection</h2>
+
+    <div class="collection-grid">
+
+        <a href="#women" class="collection-card women-card">
+            <div>
+                <h3>Women</h3>
+                <p>Elegant & Beautiful</p>
+                <span>Explore →</span>
+            </div>
+        </a>
+
+        <a href="#men" class="collection-card men-card">
+            <div>
+                <h3>Men</h3>
+                <p>Classic & Modern</p>
+                <span>Explore →</span>
+            </div>
+        </a>
+
+        <a href="#kids" class="collection-card kids-card">
+            <div>
+                <h3>Kids</h3>
+                <p>Little Fashion Stars</p>
+                <span>Explore →</span>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+<!-- WOMEN COLLECTION -->
+<section class="products-section" id="women">
+    <p class="subtitle">BEAUTY IN EVERY DETAIL</p>
+    <h2>Women's Collection</h2>
+    <div class="product-grid" id="women-products"></div>
+</section>
+
+<!-- MEN COLLECTION -->
+<section class="products-section alternate" id="men">
+    <p class="subtitle">DRESS WITH CONFIDENCE</p>
+    <h2>Men's Collection</h2>
+    <div class="product-grid" id="men-products"></div>
+</section>
+
+<!-- KIDS COLLECTION -->
+<section class="products-section" id="kids">
+    <p class="subtitle">LITTLE ONES, BIG STYLE</p>
+    <h2>Kids' Collection</h2>
+    <div class="product-grid" id="kids-products"></div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <div class="about-content">
+        <p class="subtitle">OUR STORY</p>
+        <h2>Fashion Is More Than Clothing</h2>
+        <p>
+            Welcome to Fashion Hub, your destination for
+            stylish and affordable fashion. We bring together
+            beautiful designs for women, men and kids.
+            Our goal is to make every customer feel confident
+            and comfortable.
+        </p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <p class="subtitle">WE WOULD LOVE TO HEAR FROM YOU</p>
+    <h2>Contact Us</h2>
+
+    <p>Email: fashionhub@gmail.com</p>
+    <p>Phone: +91 9876543210</p>
+    <p>Address: Salem, Tamil Nadu, India</p>
+</section>
+
+<!-- CART PANEL -->
+<div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
+
+<aside class="cart-panel" id="cart-panel">
+    <div class="cart-heading">
+        <h2>Shopping Bag</h2>
+        <button class="close-btn" onclick="closeCart()">✕</button>
+    </div>
+
+    <div id="cart-items">
+        <p class="empty-cart">Your shopping bag is empty.</p>
+    </div>
+
+    <div class="cart-footer">
+        <h3>Total: ₹<span id="cart-total">0</span></h3>
+        <button class="checkout-btn" onclick="checkout()">
+            Place Order
+        </button>
+    </div>
+</aside>
+
+<!-- FOOTER -->
+<footer>
+    <h2>FASHION HUB.</h2>
+    <p>Where Style Meets Elegance.</p>
+    <p>© 2026 Fashion Hub. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
